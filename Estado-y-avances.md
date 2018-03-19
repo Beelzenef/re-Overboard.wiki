@@ -6,7 +6,7 @@
 * [x] Persecución de enemigos por proximidad
 * [ ] Creación del escenario
 * [x] Creación de enemigos
-* [c] Disparo
+* [x] Disparo
 * [ ] Control de munición
 * [ ] Creación de enemigos u obstáculos estáticos
 * [x] Control de cámaras
