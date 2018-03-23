@@ -7,8 +7,8 @@
 * [ ] Creación del escenario
 * [x] Creación de enemigos
 * [x] Disparo
-* [ ] Control de munición
+* [x] Control de munición, _pick ups_ para aumentar el polvorín
+* [x] Control de salud, _pick ups_ para regeneración
 * [ ] Creación de enemigos u obstáculos estáticos
 * [x] Control de cámaras
-* [ ] Recolección de salud y otros _items_
 * [ ] _"¡Abandonen el barco!"_
